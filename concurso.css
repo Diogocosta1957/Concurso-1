@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background: rgb(22, 21, 21);
+    font-family: "Montserrat", sans-serif;
+    ;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+}
+
+.bem-vindo {
+    display: block;
+    text-align: center;
+    background: linear-gradient(to right, rgb(49, 46, 46), rgb(255, 72, 0), rgb(49, 46, 46));
+}
+
+.port {
+    width: 90%;
+    height: 38px;
+    font-weight: 800;
+    font-size: 70px;
+    color: azure;
+    margin-top: 0px;
+}
+
+p {
+    width: 99%;
+    height: 2px;
+    font-weight: 600;
+    font-size: 30px;
+    color: azure;
+}
+
+h3 {
+    font-size: 22px;
+    font-weight: 600;
+    width: 40%;
+    height: 33px;
+    margin-left: 77px;
+    margin-top: 299px;
+    color: gray;
+
+}
+
+h2 {
+    font-size: 30px;
+    font-weight: 900;
+    width: 40%;
+    height: 86px;
+    margin-left: 77px;
+    margin-top: -12px;
+    color: gray;
+}
+
+h1 {
+    font-size: 91px;
+    font-weight: 900;
+    width: 40%;
+    height: 81px;
+    margin-left: 77px;
+    margin-top: -41px;
+    color: rgb(255, 72, 0);
+}
+
+.instagram {
+    display: inline-block;
+    width: 70px;
+    margin-left: 27px;
+}
+
+.linkd {
+    display: inline-block;
+    width: 70px;
+    margin-left: -11px;
+}
+
+
+.rede-social {
+       display: inline-block;
+    width: 341px;
+    height: 11px;
+    margin-top: -40px;
+}
+
+
+header {
+    margin: 12px 0 0 68px;
+}
+
+.contrate-me {
+    width: 157px;
+    height: 48px;
+    border-radius: 8px;
+    background: rgb(255, 72, 0);
+    color: azure;
+    font-weight: 700;
+    font-size: 20px;
+    margin-left: 12px;
+    border: none;
+}
+
+.curriculo {
+    width: 157px;
+    height: 48px;
+    border-radius: 8px;
+    color: black;
+    font-weight: 700;
+    font-size: 20px;
+    margin-left: 12px;
+    border: 13px;
+}
+
+.diogo {
+      display: block;
+    margin-left: 1240px;
+    width: 579px;
+    margin-top: -684px;
+    margin-bottom: -26px;
+}
+
+.projetos-feitos {
+    display:inline;
+}
+
+.projetos {
+    text-align: center;
+    margin-left: 513px;
+    margin-top: 125px;
+    height: 0;
+}
+
+.img-projeto {
+    width: 348px;
+    margin-left: 280px;
+    margin-top: 59px;
+}
+
+
+.img-projeto2 {
+     width: 428px;
+    margin-left: 115px;
+    margin-top: 59px
+
+}
+
+.projeto-dog {
+      width: 308px;
+    margin-left: 115px;
+    margin-top: 59px
+
+}
